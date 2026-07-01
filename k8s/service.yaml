@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fortunegen
+  namespace: fortunegen
+  labels:
+    app: fortunegen
+spec:
+  selector:
+    app: fortunegen
+  ports:
+    - name: http
+      port: 80
+      targetPort: 3000

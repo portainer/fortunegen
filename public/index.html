@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fortune · Portainer MCP Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <h1>Fortune Generator</h1>
+        <p class="subtitle">Ask the cluster for a little wisdom.</p>
+
+        <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+        <div id="fortune-card" class="fortune" hidden>
+          <span id="fortune-badge" class="badge" hidden></span>
+          <p id="fortune-text" class="fortune-text"></p>
+        </div>
+
+        <button id="fortune-button" class="button" type="button">Give me a fortune</button>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
