@@ -17,12 +17,12 @@ spec:
     spec:
       containers:
         - name: fortunegen
-          image: portainer/fortunegen:v1.0.0
+          image: portainer/fortunegen:v2.0.0
           ports:
             - containerPort: 3000
           readinessProbe:
             httpGet:
-              path: /healthz
+              path: /health
               port: 3000
             initialDelaySeconds: 3
             periodSeconds: 5
