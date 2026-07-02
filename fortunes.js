@@ -11,9 +11,9 @@ const fortunes = [
 ];
 
 const categoryStyles = {
-  Wisdom: { label: "Wisdom", color: "#7c3aed" },
-  Humor: { label: "Humor", color: "#1570ef" },
-  Tech: { label: "Tech", color: "#12b76a" },
+  wisdom: { label: "Wisdom", color: "#7c3aed" },
+  humor: { label: "Humor", color: "#1570ef" },
+  tech: { label: "Tech", color: "#12b76a" },
 };
 
 function getFortune() {
